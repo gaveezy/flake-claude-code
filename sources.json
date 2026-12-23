@@ -1,10 +1,10 @@
 {
-  "version": "2.1.356",
+  "version": "2.1.357",
   "baseUrl": "https://downloads.claude.ai/claude-code-releases",
   "platforms": {
-    "linux-x64": "556830751c7013615cc6a1effdffc6fa8b6f7e851ac618426c58cc319fff68bc",
-    "linux-arm64": "2efbdee23bb8df854289dd31c3a52cb898038fc076142d737e514508b56842b2",
-    "darwin-x64": "7ea2cced258ba38229d4dc640c134ab3b3b31e93bb848445cc8509f7544873a6",
-    "darwin-arm64": "6e3536ff43e92a74117c7cd83fabdcbc48e9cabdc95eec742eb73c231e262f7d"
+    "linux-x64": "13a0a73b1ffac5dd027d6ae91715fe2d23f5c64d6a48ddf70b7012f9ece5dc62",
+    "linux-arm64": "24c6673a7169401174a57bda888e38ed27fa0d8823b6214db9c90d907b285754",
+    "darwin-x64": "e391db5626b40e5423be5dbf42ab45edcb13b23557098286a8226768111917a9",
+    "darwin-arm64": "c48f67bce7a56f3ee13922cb03cc0e5eaf5ced60bd23b4b367d9c77e6dc9d091"
   }
 }
